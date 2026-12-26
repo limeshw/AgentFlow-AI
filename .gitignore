@@ -1,0 +1,75 @@
+# ==========================================
+# 1. ENVIRONMENT & API KEYS (CRITICAL)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Firebase & Google Cloud Credentials
+serviceAccountKey.json
+*firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+# ==========================================
+# 2. DEPENDENCIES & LOGS (CLIENT & SERVER)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp
+.pnp.js
+
+# ==========================================
+# 3. BUILD & FRAMEWORK OUTPUTS
+# ==========================================
+# React / Vite / Next.js / Express builds
+dist/
+build/
+.next/
+out/
+.vite/
+.vercel/
+.netlify/
+.turbo/
+
+# ==========================================
+# 4. AI DATA, UPLOADS & LOCAL VECTOR STORES
+# ==========================================
+# User uploads (PDFs, images, audio for AI processing)
+uploads/
+temp/
+tmp/
+
+# Local vector databases & embeddings (if running locally)
+chroma_db/
+.chroma/
+lancedb/
+*.sqlite
+*.db
+
+# Local datasets & prompt logs
+data/
+datasets/
+*.jsonl
+*.csv
+
+# ==========================================
+# 5. MONGODB LOCAL DATA (IF SELF-HOSTED)
+# ==========================================
+dump/
+data/db/
+
+# ==========================================
+# 6. IDES, OS & TESTING
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+coverage/
+*.log
